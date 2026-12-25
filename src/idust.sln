@@ -1,6 +1,6 @@
 ﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 2012
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "idust", "idust.csproj", "{D64C690E-866A-4798-9245-D9B65E650EBD}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "idust", "idust.csproj", "{B6A737BE-D22D-499B-A72F-D6402C156B27}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -9,11 +9,11 @@ Global
 	ExportRelease|Any CPU = ExportRelease|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{D64C690E-866A-4798-9245-D9B65E650EBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{D64C690E-866A-4798-9245-D9B65E650EBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{D64C690E-866A-4798-9245-D9B65E650EBD}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
-		{D64C690E-866A-4798-9245-D9B65E650EBD}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
-		{D64C690E-866A-4798-9245-D9B65E650EBD}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
-		{D64C690E-866A-4798-9245-D9B65E650EBD}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+		{B6A737BE-D22D-499B-A72F-D6402C156B27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6A737BE-D22D-499B-A72F-D6402C156B27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6A737BE-D22D-499B-A72F-D6402C156B27}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{B6A737BE-D22D-499B-A72F-D6402C156B27}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{B6A737BE-D22D-499B-A72F-D6402C156B27}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{B6A737BE-D22D-499B-A72F-D6402C156B27}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
 	EndGlobalSection
 EndGlobal
