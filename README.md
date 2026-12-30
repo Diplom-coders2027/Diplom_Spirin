@@ -22,10 +22,10 @@
 
 ## 🛠 Технологический стек
 
-- **Backend:** `Language / Framework` (например, Python / FastAPI, Go, Java / Spring Boot, C++ / Qt)
-- **Frontend:** `Framework / Library` (например, TypeScript / React, Vue, Desktop UI)
-- **База данных:** `Database` (например, PostgreSQL, Redis, ClickHouse)
-- **Инфраструктура / CI/CD:** Docker, Docker Compose, GitHub Actions
+- **Backend:** `C# / .NET, Godot`
+- **Frontend:** `«отсутствует» / Control-узлы Godot` 
+- **База данных:** `«отсутствует»`
+- **Инфраструктура / CI/CD:** Git + dotnet/Godot, опционально GitHub Actions
 - **Документация:** Markdown / LaTeX / Typst, PlantUML / Mermaid / draw.io
 
 ---
@@ -71,28 +71,34 @@ make run
 ## 📁 Структура репозитория
 
 ```text
-├── .github/
+ .github/
 │   ├── workflows/
-│   │   └── check-pr.yml         # Автоматическая проверка гигиены PR (секреты, .env)
+│   │   └── check-pr.yml         # Проверка гигиены PR (секреты, .env)
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── 01_stage.md          # Шаблон сдачи контрольного этапа
-│   │   └── 02_question.md       # Шаблон вопроса преподавателю / проблемы
-│   └── PULL_REQUEST_TEMPLATE.md # Шаблон сдачи этапа через PR на проверку
-├── docs/                        # Пояснительная записка и сопроводительные материалы
-│   ├── diagrams/                # Исходники архитектурных диаграмм и схем БД
-│   └── README.md                # Требования к оформлению проектной документации
-├── src/                         # Исходный код разрабатываемой системы
-├── .editorconfig                # Единые правила форматирования кода (UTF-8, LF)
-├── .env.example                 # Пример конфигурационных переменных
-├── .gitignore                   # Защита от мусора и утечек секретов
-├── CONTRIBUTING.md              # Регламент разработки, Git Flow и защита main
-├── docker-compose.yml           # Стартовая конфигурация сервисов и базы данных
-├── Dockerfile                   # Базовый Dockerfile проекта
-├── GUIDELINE.md                 # Пошаговое руководство от клонирования до защиты
+│   │   └── 02_question.md       # Шаблон вопроса преподавателю
+│   └── PULL_REQUEST_TEMPLATE.md # Шаблон сдачи этапа через PR
+├── docs/                        # Пояснительная записка и материалы
+│   ├── diagrams/                # Архитектурные диаграммы (Mermaid / draw.io)
+│   └── README.md                # Требования к оформлению документации
+├── src/                         # Исходный код игры
+│   ├── scripts/
+│   │   ├── Mapg.cs              # Оркестратор генерации (TileMapLayer)
+│   │   ├── GenerateCon.cs       # GenerationContext + IGenerationPass
+│   │   └── Passes/
+│   │       ├── TerrainPas.cs    # Террейн: вода / песок / трава
+│   │       ├── TreesPas.cs      # деревья 
+│   │       └── SpawnPass.cs     # Выбор точки спавна игрока
+│   ├── scenes/                  # Сцены Godot (.tscn)
+│   └── assets/                  # Тайлсеты, текстуры, звуки
+├── .editorconfig                # Единые правила форматирования (UTF-8, LF)
+├── .gitignore                   # Мусор, .godot/, bin/, obj/
+├── CONTRIBUTING.md              # Регламент разработки, Git Flow
+├── GUIDELINE.md                 # Пошаговое руководство студента
 ├── LICENSE                      # Лицензия MIT
-├── Makefile                     # Команды быстрого старта (make run, test, lint)
-├── README.md                    # Паспорт проекта и инструкции
-└── setup.sh                     # Скрипт создания шаблона в организации GitHub
+├── README.md                    # Этот файл
+├── project.godot                # Конфигурация проекта Godot
+└── *.csproj                     # C#-проект (генерируется Godot)
 ```
 
 ---
