@@ -9,21 +9,21 @@ public class SpawnPass : IGenerationPass
         var rng = new RandomNumberGenerator { Seed = (ulong)ctx.seed + 10 };
         var trees = new HashSet<Vector2I>(ctx.Trees);
 
-        // 1. Пытаемся найти траву без дерева
+       
         if (TryPick(ctx.Grass, trees, ctx, rng, out var spawn))
         {
             ctx.PlayerSpawn = spawn;
             return;
         }
 
-        // 2. Если травы нет — берём песок без дерева
+        
         if (TryPick(ctx.Sand, trees, ctx, rng, out spawn))
         {
             ctx.PlayerSpawn = spawn;
             return;
         }
 
-        // 3. Крайний случай — просто любая не вода
+        
         for (int i = 0; i < 2000; i++)
         {
             int x = rng.RandiRange(-ctx.HalfWidth, ctx.HalfWidth - 1);
@@ -61,7 +61,7 @@ public class SpawnPass : IGenerationPass
             return true;
         }
 
-        // Если 500 попыток не хватило — берём первую подходящую из списка
+        
         foreach (var c in cells)
         {
             if (!trees.Contains(c) && !ctx.IsWater(c.X, c.Y))

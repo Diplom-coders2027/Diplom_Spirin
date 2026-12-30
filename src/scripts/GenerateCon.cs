@@ -12,10 +12,9 @@ public class GenerateContext
         public int HalfWidth  => MapWidth  / 2;
         public int HalfHeight => MapHeight / 2;
 
-        // Сырые данные, которые считают ранние пассы
-        public float[] HeightMap;   // [-1..1]
-        public float[] TempMap;     // [-1..1]
-
+       
+        public float[] HeightMap;   
+        public float[] TempMap;     
         // Результаты по слоям
         public readonly List<Vector2I> Water = new();
         public readonly List<Vector2I> Sand  = new();

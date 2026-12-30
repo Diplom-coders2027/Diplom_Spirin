@@ -7,7 +7,7 @@ public class TerrainPass : IGenerationPass
     {
         int w = ctx.MapWidth, h = ctx.MapHeight;
 
-        // ОДИН нативный вызов вместо 250 000
+        
         var img = ctx.NoiseHeight.GetImage(w, h, false, false, true);
         var data = img.GetData();
         bool isL8 = img.GetFormat() == Image.Format.L8;

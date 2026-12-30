@@ -31,8 +31,6 @@ public partial class Mapg : TileMapLayer
         new Vector2I(0, 3),
         new Vector2I(1, 3),
     };
-    private static readonly Vector2I Treev1 = new Vector2I(2, 1);
-    private static readonly Vector2I Treev2 = new Vector2I(2, 1);
 
     //Состояние генерации
     private GenerateContext _ctx;
